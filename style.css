@@ -1,0 +1,91 @@
+h1 {
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+h2 {
+  font-family:'Courier New', Courier, monospace;
+}
+p {
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+li {
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+td {
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+a:link {
+  color: #000000;
+}
+
+a:visited {
+  color: #ffffff;
+}
+a:hover {
+  color: #4900ae93;
+}
+
+body {
+  background-color: rgb(165, 222, 233);
+}
+
+.PersonalInfo {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5);
+  border: 3px solid rgb(0, 0, 0);
+  max-width: 400px;
+  margin: auto;
+  text-align: center;
+  padding: 40px;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  background-color: #24107d;
+}
+header {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5);
+  border: 2px solid rgb(0, 0, 0);
+  max-width: 400px;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  color: rgb(0, 0, 0);
+  background-color: #ffffff;
+}
+nav ul {
+  display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.SkillsAndInterest {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.SkillsAndInterest h2 {
+    font-size: 2em;
+    width: 100%;
+}
+
+.SkillsAndInterest ul {
+    list-style-type: none;
+}
+
+.SkillsAndInterest li {
+    color: #000000;
+    background-color: #ddd0ff;
+  margin: 10px;
+  padding: 2px;
+  font-size: 1.5em;
+  text-align: center;
+  border-radius: 10px;
+}
+
+@media screen and (max-width: 768px) {
+  .body {
+    width: 100%;
+    margin: auto;
+  }
+}
